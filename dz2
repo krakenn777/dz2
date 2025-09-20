@@ -1,0 +1,25 @@
+class Tvarina:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def sound(self):
+        return "какой то животное издает звук"
+
+
+class Sobaka(Tvarina):
+    def sound(self):
+        return f"{self.name} делает: Гав-гав!"
+
+
+class Kit(Tvarina):
+    def sound(self):
+        return f"{self.name} делает: Мяу!"
+
+
+# Приклад роботи
+sobaka = Sobaka("Барсик", 3)
+kit = Kit("Мурзик", 2)
+
+print(sobaka.sound())
+print(kit.sound())
